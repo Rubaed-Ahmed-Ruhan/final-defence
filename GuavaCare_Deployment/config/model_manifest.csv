@@ -1,0 +1,6 @@
+Model,file,input_shape,input_range,output,sha256,size_mb
+Original_Field,models/Original_Field.keras,"[224, 224, 3]","[-1.0, 1.0]",Diseased sigmoid score,239c6471907eaf8118cad68b2594f02df3305f1a9d1211acad4a300644126b1f,11.055
+Original_Lab,models/Original_Lab.keras,"[224, 224, 3]","[-1.0, 1.0]",Diseased sigmoid score,b158076d8ace1b9e80a1699171d7c1516738223f38e581474798cd3eb72819ff,11.055
+D3_CORAL,models/D3_CORAL.keras,"[224, 224, 3]","[-1.0, 1.0]",Diseased sigmoid score,e1b45ad38f9cd0b68d6c61a890aa2238e89c3ff2996deea6b661edaccbed2a69,9.795
+LODO_A,models/LODO_A.keras,"[224, 224, 3]","[-1.0, 1.0]",Diseased sigmoid score,f2cce4745a423106517a6683cc8034be6db0407e9faa34217c3736d3af724db1,11.055
+LODO_B,models/LODO_B.keras,"[224, 224, 3]","[-1.0, 1.0]",Diseased sigmoid score,d800a5d001cef656e6e92a00f54175f40b43dc1e46f04cc84c06c38f45f6f725,11.055

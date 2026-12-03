@@ -1,0 +1,15 @@
+{
+    "class_mapping.json": "58e2cee552c8eabfdb235ecb8b57a426c03524a15e6563441b1c15d843d812d0",
+    "deployment_notes.json": "65f43c369d0a18399310da3ec80227f1adfa6e78a557bc99e2943b33e9ac84dd",
+    "efficientnet_feature_extractor.keras": "39f4aa0150cb7da79b0aa1852f8e32cf5de441416af39102309f0a0db04b1c69",
+    "efficientnet_reference_0.npy": "62a68c3815a2712dc08207c95b1c2149fea305df4be664d73e07e94678ac3ae4",
+    "efficientnet_reference_1.npy": "5c44662918bd42d45ce0f47520b104c93fea584cd37a587160ce58f673d57d47",
+    "efficientnet_reference_2.npy": "54d182bae49dff47854f5125babf783df15028da2d5b3250a004ce4af354ab6b",
+    "efficientnet_rejection_config.json": "91a2cf276c18f4f5b4d4639bd298c2291391ad13746f5f4912bd1148ca49c29c",
+    "efficientnet_rejection_primary.csv": "049ba4ffbc815a51f0bb09c9e65179ea79cef3e65af4d6f84b9df0ad43493a93",
+    "efficientnet_rejection_test.csv": "def6e220da01192ed9c5ee57c41e9b1d568dcfecbb7a9b6fd0c139c70eca70f2",
+    "efficientnet_svm.joblib": "968c6814f50f935f86c595596f87e06f131ac8de169de25d1a7166b4b065f97f",
+    "efficientnet_svm_confusion_matrix.csv": "d4edcef17f814f017048d1b4413400e66d5eedd0e9c7ab2dff80b70e207daf05",
+    "efficientnet_svm_test.csv": "b230f11ede3a250f9fdcc614b6ec1141d3605744d033ad09359b4e557bcc7947",
+    "efficientnet_svm_validation.csv": "20af60575b3028f2888d2d469fbea329aa6553fdb9579f6c38016febb60dd1c3"
+}

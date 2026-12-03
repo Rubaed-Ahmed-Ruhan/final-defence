@@ -1,0 +1,44 @@
+{
+    "mode": "Unified Anomaly Screening",
+    "status": "Experimental",
+    "replace_default_mode": false,
+    "model_file": "unified_mobilenetv2_best.keras",
+    "reference_features_file": "healthy_reference_features.npy",
+    "input_shape": [
+        224,
+        224,
+        3
+    ],
+    "color_order": "RGB",
+    "resize_method": "bilinear",
+    "antialias": false,
+    "normalization": "image / 127.5 - 1.0",
+    "binary_threshold": 0.5,
+    "feature_layer": "global_pooling",
+    "feature_dimension": 1280,
+    "feature_normalization": "L2",
+    "distance_metric": "cosine",
+    "nearest_neighbors": 5,
+    "healthy_reference_images": 799,
+    "anomaly_threshold": 0.2582014799118042,
+    "decision_rules": {
+        "Diseased": "Binary score >= 0.5",
+        "Uncertain": "Binary score < 0.5 and anomaly score > threshold",
+        "Healthy": "Binary score < 0.5 and anomaly score <= threshold",
+        "Incomplete": "Required model or anomaly computation failed"
+    },
+    "anomaly_is_confirmed_disease": false,
+    "subtype_only_after_diseased": true,
+    "preserve_existing_models": true,
+    "scores_are_calibrated": false,
+    "unknown_disease_guaranteed": false,
+    "file_sha256": {
+        "unified_mobilenetv2_best.keras": "fc3a2aef281f0b5e332e0f929e69a625e2695e56c49caeb661f3ef88847a894f",
+        "healthy_reference_features.npy": "df4dc6295a6b1c98fccdf182ade3b7ba686a4f0e666c44ce66a9b636df804b84",
+        "anomaly_screening_config.json": "c18193fb743bb39bee344d4f2b7735dd5efdb3dd896dbdd3d1cce31895e491bf",
+        "unified_training_config.json": "69f518e865d2f708ca920cc67ca3223d73616a1569b1f2129ee7d67007d335fe",
+        "unified_binary_evaluation.csv": "a6b4200627b5872124fa457034c52a1841b2c045f5f9ae074efeba4aa8376629",
+        "unified_screening_evaluation.csv": "4b460570fb9be6886bc907ba74699972f2599e44626d11048524fceaee837622",
+        "unified_primary_predictions.csv": "e14f967761df39d427675f0a62ea8a5a43a6c441af79dc5113fa097edfef031a"
+    }
+}

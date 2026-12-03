@@ -1,0 +1,153 @@
+{
+    "application": "GuavaCare AI",
+    "version": "2.0-research",
+    "status": "research_prototype",
+    "default_mode": "standard_screening",
+    "input": {
+        "height": 224,
+        "width": 224,
+        "channels": 3,
+        "color_order": "RGB",
+        "resize_method": "bilinear",
+        "antialias": false,
+        "normalization": "image / 127.5 - 1.0"
+    },
+    "labels": {
+        "0": "Healthy",
+        "1": "Diseased",
+        "2": "Uncertain"
+    },
+    "models": {
+        "Original_Field": {
+            "file": "models/Original_Field.keras",
+            "input_shape": [
+                224,
+                224,
+                3
+            ],
+            "input_range": [
+                -1.0,
+                1.0
+            ],
+            "output": "Diseased sigmoid score",
+            "sha256": "239c6471907eaf8118cad68b2594f02df3305f1a9d1211acad4a300644126b1f",
+            "size_mb": 11.055
+        },
+        "Original_Lab": {
+            "file": "models/Original_Lab.keras",
+            "input_shape": [
+                224,
+                224,
+                3
+            ],
+            "input_range": [
+                -1.0,
+                1.0
+            ],
+            "output": "Diseased sigmoid score",
+            "sha256": "b158076d8ace1b9e80a1699171d7c1516738223f38e581474798cd3eb72819ff",
+            "size_mb": 11.055
+        },
+        "D3_CORAL": {
+            "file": "models/D3_CORAL.keras",
+            "input_shape": [
+                224,
+                224,
+                3
+            ],
+            "input_range": [
+                -1.0,
+                1.0
+            ],
+            "output": "Diseased sigmoid score",
+            "sha256": "e1b45ad38f9cd0b68d6c61a890aa2238e89c3ff2996deea6b661edaccbed2a69",
+            "size_mb": 9.795
+        },
+        "LODO_A": {
+            "file": "models/LODO_A.keras",
+            "input_shape": [
+                224,
+                224,
+                3
+            ],
+            "input_range": [
+                -1.0,
+                1.0
+            ],
+            "output": "Diseased sigmoid score",
+            "sha256": "f2cce4745a423106517a6683cc8034be6db0407e9faa34217c3736d3af724db1",
+            "size_mb": 11.055
+        },
+        "LODO_B": {
+            "file": "models/LODO_B.keras",
+            "input_shape": [
+                224,
+                224,
+                3
+            ],
+            "input_range": [
+                -1.0,
+                1.0
+            ],
+            "output": "Diseased sigmoid score",
+            "sha256": "d800a5d001cef656e6e92a00f54175f40b43dc1e46f04cc84c06c38f45f6f725",
+            "size_mb": 11.055
+        }
+    },
+    "screening_modes": {
+        "standard_screening": {
+            "display_name": "Standard Screening",
+            "models": [
+                "Original_Field",
+                "Original_Lab"
+            ],
+            "healthy_threshold": 0.5,
+            "diseased_threshold": 0.5,
+            "rule": "consensus"
+        },
+        "domain_adaptive_screening": {
+            "display_name": "Domain-Adaptive Screening",
+            "models": [
+                "Original_Field",
+                "D3_CORAL"
+            ],
+            "healthy_threshold": 0.5,
+            "diseased_threshold": 0.5,
+            "rule": "consensus",
+            "experimental": true
+        }
+    },
+    "decision_rules": {
+        "Healthy": "All selected scores below healthy threshold",
+        "Diseased": "All selected scores at or above diseased threshold",
+        "Uncertain": "All other cases"
+    },
+    "unseen_disease_research": {
+        "models": [
+            "LODO_A",
+            "LODO_B"
+        ],
+        "LODO_A_excluded_disease": "fruit_fly",
+        "LODO_B_excluded_disease": "Anthracnose",
+        "experimental_only": true,
+        "affects_default_prediction": false
+    },
+    "disease_subtype": {
+        "preserve_existing_gui_model": true,
+        "run_only_after_diseased_screening": true,
+        "known_classes": [
+            "Anthracnose",
+            "fruit_fly",
+            "healthy_guava"
+        ],
+        "interpretation": "Suspected subtype, not confirmed diagnosis"
+    },
+    "limitations": [
+        "Scores are not calibrated probabilities.",
+        "Uncertain predictions require further inspection.",
+        "Unknown disease detection is not guaranteed.",
+        "Primary dataset has no verified ground truth.",
+        "Test datasets were used in earlier experiments.",
+        "Deployment modes are research prototypes."
+    ]
+}

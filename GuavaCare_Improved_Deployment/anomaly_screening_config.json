@@ -1,0 +1,15 @@
+{
+    "method": "K-nearest-neighbor feature distance",
+    "feature_layer": "global_pooling",
+    "feature_normalization": "L2",
+    "distance_metric": "cosine",
+    "neighbors": 5,
+    "healthy_reference_images": 799,
+    "binary_threshold": 0.5,
+    "anomaly_threshold": 0.2582014799118042,
+    "threshold_selection": "Validation only",
+    "max_additional_healthy_referral": 0.1,
+    "anomaly_result": "Uncertain",
+    "anomaly_is_confirmed_disease": false,
+    "test_used_for_threshold_selection": false
+}

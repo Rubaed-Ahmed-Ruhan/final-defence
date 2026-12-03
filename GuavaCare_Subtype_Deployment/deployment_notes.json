@@ -1,0 +1,23 @@
+{
+    "model": "EfficientNetB0 + SVM",
+    "status": "experimental_only",
+    "input_size": [
+        224,
+        224,
+        3
+    ],
+    "input_pixel_range": [
+        0,
+        255
+    ],
+    "feature_normalization": "L2",
+    "known_classes": [
+        "Anthracnose",
+        "fruit_fly",
+        "healthy_guava"
+    ],
+    "independent_field_validated": false,
+    "unknown_disease_validated": false,
+    "farmer_facing_named_subtypes": false,
+    "preserve_binary_screening": true
+}

@@ -1,0 +1,33 @@
+{
+    "architecture": "MobileNetV2",
+    "weights": "ImageNet",
+    "training_images": 3075,
+    "validation_images": 660,
+    "seed": 42,
+    "batch_size": 32,
+    "domain_class_weighting": true,
+    "training_augmentation": true,
+    "stage1_max_epochs": 15,
+    "stage2_max_epochs": 20,
+    "stage1_learning_rate": 0.001,
+    "stage2_learning_rate": 1e-05,
+    "fine_tuning_last_layers": 36,
+    "batch_normalization_frozen": true,
+    "selection_metric": "Mean Lab and Field Balanced Accuracy",
+    "selected_stage": "Stage 1 - Transfer Learning",
+    "selected_validation_score": 0.919251477034496,
+    "input_shape": [
+        224,
+        224,
+        3
+    ],
+    "input_range": [
+        -1.0,
+        1.0
+    ],
+    "healthy_label": 0,
+    "diseased_label": 1,
+    "threshold": 0.5,
+    "primary_training": false,
+    "test_training": false
+}

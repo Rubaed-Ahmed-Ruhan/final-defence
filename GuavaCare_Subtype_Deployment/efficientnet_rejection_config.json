@@ -1,0 +1,21 @@
+{
+    "architecture": "EfficientNetB0",
+    "classifier": "SVM",
+    "class_names": [
+        "Anthracnose",
+        "fruit_fly",
+        "healthy_guava"
+    ],
+    "neighbors": 5,
+    "distance_metric": "cosine",
+    "class_distance_thresholds": [
+        0.27089056372642517,
+        0.3417995870113373,
+        0.28518572449684143
+    ],
+    "require_class_agreement": false,
+    "validation_target_met": true,
+    "independent_field_validated": false,
+    "unknown_disease_validated": false,
+    "deployment_status": "experimental_only"
+}

@@ -1,0 +1,2 @@
+Model,Val_Accuracy,Val_Balanced_Accuracy,Val_Macro_F1
+EfficientNetB0_SVM,0.9947183098591549,0.9930555555555555,0.9939072487420101
